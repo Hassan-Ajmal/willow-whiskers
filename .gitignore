@@ -1,0 +1,6 @@
+data/contact.json
+data/subscribe.json
+data/reservations.json
+.env
+node_modules/
+.DS_Store

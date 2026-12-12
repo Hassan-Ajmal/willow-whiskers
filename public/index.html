@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Willow &amp; Whiskers | Independent pet shop</title>
+<meta name="description" content="An independent pet shop. Considered food, toys and gear for dogs, cats and small pets.">
+<meta name="theme-color" content="#ef9d4c">
+<link rel="canonical" href="https://willowandwhiskers.example/">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Willow &amp; Whiskers">
+<meta property="og:title" content="Willow &amp; Whiskers | Independent pet shop (concept demo)">
+<meta property="og:description" content="Considered food, toys and gear for dogs, cats and small pets. A concept demo, not a real shop.">
+<meta property="og:image" content="https://willowandwhiskers.example/assets/og.jpg"><meta property="og:url" content="https://willowandwhiskers.example/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Willow &amp; Whiskers | Independent pet shop (concept demo)">
+<meta name="twitter:description" content="Considered food, toys and gear for dogs, cats and small pets."><meta name="twitter:image" content="https://willowandwhiskers.example/assets/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Willow & Whiskers","description":"Fictional independent pet shop used as a concept demo.","url":"https://willowandwhiskers.example/","image":"https://willowandwhiskers.example/assets/og.jpg","email":"hello@willowandwhiskers.example","telephone":"+1-555-010-0142","address":{"@type":"PostalAddress","streetAddress":"14 Marigold Lane","addressLocality":"Eastbrook","addressRegion":"OR","postalCode":"97000","addressCountry":"US"},"openingHours":["Mo-Sa 10:00-19:00","Su 12:00-17:00"]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315100c'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='40' text-anchor='middle' fill='%23ef9d4c'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/poster.jpg" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="loader" role="status" aria-live="polite">
+  <span class="sr">Loading Willow &amp; Whiskers</span>
+  <p class="l-brand" aria-hidden="true">Willow <i>&amp;</i> Whiskers</p>
+  <p class="l-count" id="count" aria-hidden="true">000</p>
+</div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand">Willow <i>&amp;</i> Whiskers<span class="star" aria-hidden="true">✳︎</span></a>
+  <nav class="nav-d" aria-label="Primary"><a href="#shop">Shop</a><a href="#story">Stories</a><a href="#care">Care notes</a><a href="#visit">Visit</a></nav>
+  <a href="#visit" class="nav-cta">Visit the shop</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="m-overlay" id="mOverlay" aria-hidden="true" inert>
+  <a href="#shop">Shop</a><a href="#story">Stories</a><a href="#care">Care notes</a><a href="#visit">Visit</a>
+</div>
+
+<main id="main" tabindex="-1">
+  <h1 class="sr">Willow &amp; Whiskers, an independent pet shop</h1>
+  <!-- ENTRY: video head follows the cursor -->
+  <section class="hero" id="top">
+    <video id="hero-video" src="assets/hero.mp4" poster="assets/poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+    <div class="hero-in">
+      <p class="intro">Hey there, meet Willow,<br>the shop's resident guide</p>
+      <p class="type" aria-live="polite"><span id="typeText"></span><span class="caret" id="caret"></span></p>
+      <div class="pills" id="pills">
+        <button class="pill pill-solid" data-reply="dog" data-go="dogs">Shop for my dog</button>
+        <button class="pill pill-solid" data-reply="cat" data-go="cats">Shop for my cat</button>
+        <button class="pill pill-solid" data-reply="small" data-go="small">Small pets &amp; birds</button>
+        <button class="pill pill-solid" data-reply="visit" data-go="#visit">Find the shop</button>
+        <button class="pill pill-line" id="copyEmail" aria-label="Copy email address"><span>Reach us: <u id="emailTxt"></u></span></button>
+      </div>
+    </div>
+    <p class="hint" id="hint"><span class="fine">Move your cursor to turn Willow's head</span><span class="coarse">Drag to turn Willow's head</span></p>
+    <a class="scroll-cue" href="#shop" aria-label="Scroll to the shop">Scroll</a>
+  </section>
+
+  <div class="sheet">
+    <section class="wrap sec" id="shop">
+      <div class="head rv">
+        <div><p class="label">The shelf</p><h2>Chosen, <i>not stocked.</i></h2></div>
+        <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="dogs">Dogs</button><button data-f="cats">Cats</button><button data-f="small">Small pets</button><button data-f="birds">Birds</button></div>
+      </div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="promises rv">
+        <div><span>01</span><h3>If we wouldn't, it isn't</h3><p>Nothing reaches the shelf unless we'd give it to our own animals.</p></div>
+        <div><span>02</span><h3>Honest advice</h3><p>Tell us about your pet. We'll point you to what they actually need.</p></div>
+        <div><span>03</span><h3>Reserve, then collect</h3><p>Held for three days, pay in store, no obligation. After three days it goes back on the shelf.</p></div>
+      </div>
+    </section>
+
+    <!-- Sample story (replace with a real customer story + permission) -->
+    <section class="story" id="story" data-dark><div class="wrap story-in">
+      <div class="rv"><p class="label">Story · Sample</p><h2>Biscuit finds <i>his people.</i></h2></div>
+      <dl class="rv">
+        <div><dt>The problem</dt><dd>A rescue greyhound who wouldn't eat and pulled on every walk.</dd></div>
+        <div><dt>What we did</dt><dd>A gentler single-protein food and a softer lead.</dd></div>
+        <div><dt>The result</dt><dd>A clean bowl within a week. Calm walks within a month.</dd></div>
+      </dl>
+    <p class="sample-note rv">Sample story written for this concept demo. It will be replaced with a real customer story, shared with written permission.</p>
+    </div></section>
+
+    <section class="wrap sec" id="care">
+      <div class="head rv"><div><p class="label">Care notes</p><h2>Small things <i>worth knowing.</i></h2></div></div>
+      <div class="notes">
+        <article class="rv"><span>Dogs</span><h3>How to read a dog food label</h3><p>The first three ingredients tell you most of what you need.</p></article>
+        <article class="rv"><span>Cats</span><h3>Why your cat ignores the expensive bed</h3><p>It's usually about warmth and walls, not price.</p></article>
+        <article class="rv"><span>Small pets</span><h3>Hay first, always</h3><p>Why fibre matters more than treats for rabbits.</p></article>
+      </div>
+    </section>
+
+    <section class="visit" id="visit"><div class="wrap sec visit-in">
+      <div class="rv">
+        <p class="label">Visit</p><h2>Come say <i>hello.</i></h2>
+        <p class="lead">Bring your pet. Water bowls and biscuits are always out.</p>
+        <ul class="info"><li><b>Address</b>14 Marigold Lane, Eastbrook, OR 97000 (fictional)</li><li><b>Hours</b>Mon–Sat 10–7 · Sun 12–5</li><li><b>Phone</b><a href="tel:+15550100142">(555) 010-0142</a></li><li><b>Email</b><a href="mailto:hello@willowandwhiskers.example">hello@willowandwhiskers.example</a></li></ul>
+      </div>
+      <form id="contactForm" class="form rv" data-endpoint="contact" method="post" action="/api/contact">
+        <label>Name<input name="name" required maxlength="80" autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Message<textarea name="message" rows="3" required maxlength="1000"></textarea></label>
+        <p class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></p>
+        <p class="fine-print">We use your details only to reply to you. <a href="privacy.html">Privacy notice</a></p>
+        <button class="pill pill-solid big" type="submit">Send message</button>
+        <p class="status" role="status"></p>
+      </form>
+    </div></section>
+
+    <footer class="foot" data-dark>
+      <div class="wrap">
+        <div class="news rv"><p class="label">A letter, once a month</p>
+          <form id="newsForm" class="inline" data-endpoint="subscribe" method="post" action="/api/subscribe"><input name="email" type="email" required placeholder="Your email" aria-label="Email address"><p class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></p><button class="pill pill-solid" type="submit">Subscribe</button></form>
+          <p class="fine-print">Opt-in only: we email you only if you subscribe here, and you can unsubscribe any time. <a href="privacy.html">Privacy notice</a></p>
+          <p class="status" role="status"></p></div>
+        <p class="demo-line">Concept demo. Not a real shop; “Willow &amp; Whiskers” is a fictional brand.</p>
+        <p class="giant" aria-hidden="true">Willow <i>&amp;</i> Whiskers</p>
+        <div class="foot-row"><span>© <span id="yr"></span> Willow &amp; Whiskers</span><span><a href="privacy.html">Privacy</a> · <a href="admin.html">Staff</a></span></div>
+      </div>
+    </footer>
+  </div>
+</main>
+
+<button class="snd" id="snd" aria-pressed="true" aria-label="Toggle sound"><i></i><i></i><i></i><span>Sound on</span></button>
+
+<dialog id="reserve">
+  <button class="x" type="button" id="rClose" aria-label="Close reservation dialog">×</button>
+  <form id="reserveForm" class="form" data-endpoint="reservations" method="dialog">
+    <p class="label">Reserve</p><h3 id="rName"></h3><p class="muted">Held for three days, pay in store, no obligation. If you don't collect it within three days, it simply goes back on the shelf.</p>
+    <input type="hidden" name="productId"><input type="hidden" name="product">
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" required minlength="6" maxlength="30"></label>
+    <p class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></p>
+    <p class="fine-print">We use your name and phone only to hold this item. <a href="privacy.html">Privacy notice</a></p>
+    <div class="row"><button class="pill pill-solid big" type="submit">Reserve</button><button class="link" type="button" id="rCancel">Cancel</button></div>
+    <p class="status" role="status"></p>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

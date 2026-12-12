@@ -1,0 +1,4 @@
+body{background:var(--bone);overflow:auto}.admin{padding-block:4rem}.admin .inline{margin-top:2rem;max-width:26rem}
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin:1rem 0 3rem}th,td{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay-text)}.box{overflow-x:auto}.admin h3{margin-top:2rem}
+.admin input{color:var(--ink);border-color:rgba(21,16,12,.4)}

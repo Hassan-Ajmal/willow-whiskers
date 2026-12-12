@@ -1,0 +1,11 @@
+[
+ {"id":"p1","name":"Slow-Roast Chicken Kibble","category":"dogs","price":24,"note":"Small-batch, single protein"},
+ {"id":"p2","name":"Hemp Rope Tug","category":"dogs","price":9,"note":"Hand-knotted, plastic-free"},
+ {"id":"p3","name":"Waxed Canvas Lead","category":"dogs","price":28,"note":"Softens with every walk"},
+ {"id":"p4","name":"Salmon Pâté, Grain-Free","category":"cats","price":3,"note":"Per tin, no fillers"},
+ {"id":"p5","name":"Sisal Scratch Arch","category":"cats","price":32,"note":"Sturdy, sits flat"},
+ {"id":"p6","name":"Wool Felt Cave Bed","category":"cats","price":45,"note":"Handmade, machine washable"},
+ {"id":"p7","name":"Timothy Hay Bundle","category":"small","price":12,"note":"For rabbits and guinea pigs"},
+ {"id":"p8","name":"Willow Tunnel","category":"small","price":15,"note":"Chewable and safe"},
+ {"id":"p9","name":"Seed & Fruit Blend","category":"birds","price":10,"note":"Mixed for small parrots"}
+]
