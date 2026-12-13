@@ -6,7 +6,7 @@
     "start": "node server.js"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "description": "Willow & Whiskers concept demo (local server.js, or Vercel functions in /api)"
 }
