@@ -54,7 +54,7 @@ body:has(.m-overlay.open) .nav{color:var(--bone)}
 .hero{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:var(--apricot);touch-action:pan-y;display:flex;align-items:flex-end}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;pointer-events:none}
 .hero-in{position:relative;z-index:2;width:min(46rem,100%);padding:0 clamp(1.25rem,3.5vw,2.5rem) clamp(3rem,7vh,5rem)}
-.intro{font-size:1.05rem;line-height:1.35;opacity:.8;margin-bottom:1.1rem;user-select:none}
+.intro{font-size:1.05rem;line-height:1.35;filter:blur(3.5px);opacity:.8;margin-bottom:1.1rem;user-select:none}
 .type{font:400 clamp(2.1rem,4.8vw,3.9rem)/1.04 var(--serif);letter-spacing:-.025em;min-height:3.2em;margin-bottom:1.5rem;text-wrap:balance}
 .caret{display:inline-block;width:2px;height:.9em;background:var(--ink);margin-left:3px;vertical-align:-.05em;animation:blink 1s step-end infinite}.caret.off{display:none}
 @keyframes blink{50%{opacity:0}}

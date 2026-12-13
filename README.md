@@ -17,15 +17,28 @@ An editorial pet-shop website whose hero is a film of a clay shiba whose head fo
 ## Tech stack, and why zero dependencies
 HTML, CSS and vanilla JavaScript on a Node.js (18+) server using only `http`, `fs`, `path` and `crypto`. No `npm install`, nothing to patch, nothing to supply-chain, and the whole backend is readable in one sitting.
 
-## Run it
+## Run it locally
 ```
 node server.js
 ```
 Open http://localhost:3000. Serve through `server.js`, not by double-clicking `index.html` (video scrubbing needs Range requests).
 
+## Deploy on Vercel (free, no server to keep running)
+The `public/` folder is served as static files and `/api` holds small serverless functions. Submissions are stored in a free **Upstash Redis** database, reached with plain `fetch` (still zero npm dependencies). `vercel.json` carries the security headers (CSP etc.) and the long asset cache.
+
+1. Push this repo to GitHub, then on vercel.com choose **Add New > Project** and import it. When GitHub asks which repositories Vercel may access, choose *Only select repositories*.
+2. Framework preset **Other**, no build command. The output folder (`public`) comes from `vercel.json`.
+3. Add the environment variable **`ADMIN_KEY`** (a long random secret) before the first deploy.
+4. In the project, open **Storage** (or the Marketplace), add **Upstash Redis**, create a free database and connect it to the project. This adds `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` automatically.
+5. **Redeploy** (Deployments > ... > Redeploy) so the functions see the new variables.
+6. Open the site, send a test message, then check `/admin.html` with your `ADMIN_KEY`.
+
+Notes: Vercel's free Hobby plan is for personal, non-commercial use. Rate limits are fixed time windows kept in Redis (a visitor can briefly get up to twice the limit across a window boundary). Edit `data/products.json` and redeploy to change the shelf. Vercel sets the visitor IP (`x-real-ip`) itself, so it can't be forged by clients. Stored submissions can be viewed or deleted in the admin inbox or Upstash's data browser; honour the retention periods in `privacy.html` yourself.
+
 ## Configuration
 | Variable | Purpose |
 |---|---|
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Vercel only: added automatically by the Upstash integration. |
 | `PORT` | Port to listen on (default 3000) |
 | `TRUST_PROXY` | Number of reverse proxies in front of the app (e.g. `1` on Render/Railway/Nginx, `2` for Cloudflare + host). Needed so rate limits apply per visitor, not to everyone at once. Client IPs are read from the **right** of `X-Forwarded-For`, because the left side can be forged. Leave unset when running locally. |
 | `ADMIN_KEY` | Staff inbox key. **If unset, a random key is generated and printed once at startup.** A key you supply is never printed. |
@@ -36,7 +49,9 @@ Brand details to change for a real client: `EMAIL` and `CURRENCY` at the top of 
 
 ## Project structure
 ```
-server.js            routes, rate limits, security headers, static files (Range, ETag)
+server.js            local server: routes, rate limits, headers, static files (stores submissions in data/)
+api/  lib/          Vercel functions + Upstash storage layer (used only when deployed on Vercel)
+vercel.json         Vercel headers and output folder
 data/products.json   the shelf; add "image":"assets/your-photo.jpg" to a product to show a photo
 data/*.json          submissions (git-ignored, created on first use)
 public/              index.html, privacy.html, 404.html, admin.html (+ .js/.css), styles.css, script.js

@@ -1,1 +1,12 @@
-{ "name": "willow-whiskers", "version": "1.0.0", "private": true, "scripts": { "start": "node server.js" }, "engines": { "node": ">=18" } }
+{
+  "name": "willow-whiskers",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "description": "Willow & Whiskers concept demo (local server.js, or Vercel functions in /api)"
+}
